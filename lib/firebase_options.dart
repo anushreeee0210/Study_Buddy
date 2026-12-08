@@ -68,6 +68,7 @@ class DefaultFirebaseOptions {
     apiKey: 'AIzaSyA1KA_2P9wum2wnCtafJWuBlKiqnpMGLK4',
     appId: '1:199484894415:web:a9d07d29f0a719e19e5bba',
     messagingSenderId: '199484894415',
+
     projectId: 'studdybuddy-442a4',
     authDomain: 'studdybuddy-442a4.firebaseapp.com',
     storageBucket: 'studdybuddy-442a4.firebasestorage.app',
